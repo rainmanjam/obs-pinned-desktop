@@ -1,0 +1,13 @@
+Pinned Desktop for OBS
+
+This independent OBS Studio plugin is distributed under the GNU General
+Public License, version 2 or (at your option) any later version. See LICENSE.
+There is no warranty, to the extent permitted by applicable law.
+
+The plugin links to libobs from the user's installation of OBS Studio.
+OBS Studio and libobs are projects of the OBS Project and its contributors.
+https://github.com/obsproject/obs-studio
+
+The build uses headers from SIMDe, distributed under the MIT license.
+See docs/SIMDe-LICENSE for its copyright and permission notice.
+https://github.com/simd-everywhere/simde

@@ -1,0 +1,6 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 115
+ObjCBlockIndentWidth: 4
+BreakBeforeBraces: Linux
+SortIncludes: Never

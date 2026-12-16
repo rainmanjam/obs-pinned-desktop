@@ -1,0 +1,14 @@
+.deps/
+build/
+.DS_Store
+dist/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.p12
+*.p8
+*.mobileprovision
+
+# Raw integration captures and test logs stay local.
+/Evidence/

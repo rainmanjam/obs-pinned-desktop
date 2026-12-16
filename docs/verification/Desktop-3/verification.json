@@ -1,0 +1,55 @@
+{
+  "frames": 557,
+  "fps": 30,
+  "display": 1,
+  "source": 154,
+  "destination": 156,
+  "away_start": 4.1,
+  "away_end": 15.433,
+  "away_seconds": 11.333,
+  "away_frames": 340,
+  "windows": [
+    {
+      "name": "Orbit",
+      "window_id": 2786,
+      "x_y_width_height": [
+        72,
+        84,
+        840,
+        900
+      ],
+      "distinct_readings_away": 225,
+      "graphic_changes_away": 224,
+      "max_hold_frames_away": 3,
+      "max_edge_error_pixels": 0
+    },
+    {
+      "name": "Signal",
+      "window_id": 2787,
+      "x_y_width_height": [
+        936,
+        84,
+        912,
+        426
+      ],
+      "distinct_readings_away": 225,
+      "graphic_changes_away": 224,
+      "max_hold_frames_away": 3,
+      "max_edge_error_pixels": 0
+    },
+    {
+      "name": "Levels",
+      "window_id": 2788,
+      "x_y_width_height": [
+        936,
+        558,
+        912,
+        426
+      ],
+      "distinct_readings_away": 225,
+      "graphic_changes_away": 224,
+      "max_hold_frames_away": 3,
+      "max_edge_error_pixels": 0
+    }
+  ]
+}

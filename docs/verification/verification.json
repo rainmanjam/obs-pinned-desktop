@@ -1,0 +1,45 @@
+{
+  "recording": "OBS-test.mkv",
+  "fps": 30.0,
+  "frames": 497,
+  "display": "1",
+  "window": "2585",
+  "segments": [
+    {
+      "active": 1,
+      "start": 0.0,
+      "end": 4.133,
+      "frames": 124,
+      "first_tick": 82,
+      "last_tick": 164,
+      "unique_ticks": 78,
+      "max_hold_frames": 4,
+      "backwards": 0,
+      "matches": 124
+    },
+    {
+      "active": 0,
+      "start": 4.133,
+      "end": 13.567,
+      "frames": 283,
+      "first_tick": 165,
+      "last_tick": 353,
+      "unique_ticks": 179,
+      "max_hold_frames": 3,
+      "backwards": 0,
+      "matches": 283
+    },
+    {
+      "active": 1,
+      "start": 13.567,
+      "end": 16.567,
+      "frames": 90,
+      "first_tick": 354,
+      "last_tick": 414,
+      "unique_ticks": 58,
+      "max_hold_frames": 4,
+      "backwards": 0,
+      "matches": 90
+    }
+  ]
+}

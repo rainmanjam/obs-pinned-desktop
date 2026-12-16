@@ -1,0 +1,18 @@
+info: OS Version: Version 27.4 (Build 26D5036g)
+info: OBS 33.0.3 (mac)
+info:     pinned-desktop
+info: ==== Recording Start ===============================================
+info: [ffmpeg muxer: 'simple_file_output'] Writing file 'OBS-test.mkv'...
+info: [ffmpeg muxer: 'simple_file_output'] Output of file 'OBS-test.mkv' stopped
+info: ==== Recording Stop ================================================
+info: Number of memory leaks: 1
+
+OtherDesktop Center display, id 1, bounds {{0, 0}, {2560, 1440}}
+CenterClock Center display, id 1, bounds {{0, 0}, {2560, 1440}}
+CenterClock Requesting pin for window 2585, frame {{0, 0}, {2560, 1440}}
+CenterClock Activating OtherDesktop, request sent 1
+OtherDesktop Activation requested, active Space 0, display 1
+CenterClock Clock Space inactive, regular desktop active
+OtherDesktop Activating CenterClock, request sent 1
+CenterClock Returned to clock Space
+CenterClock Finished

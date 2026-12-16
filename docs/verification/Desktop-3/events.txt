@@ -1,0 +1,16 @@
+starting 33.0.3
+ready No windows pinned. Choose a display and start the countdown.
+pinning 2786,2787,2788
+armed 3 of 3 windows have an image.
+MultiCharts #2788   2 frames · last 0.0 s ago
+MultiCharts #2787   4 frames · last 0.0 s ago
+MultiCharts #2786   6 frames · last 0.0 s ago
+recording 3 of 3 windows have an image.
+MultiCharts #2788   6 frames · last 0.0 s ago
+MultiCharts #2787   8 frames · last 0.0 s ago
+MultiCharts #2786   10 frames · last 0.0 s ago
+stopping 3 of 3 windows have an image.
+MultiCharts #2788   35 frames · last 0.0 s ago
+MultiCharts #2787   36 frames · last 0.1 s ago
+MultiCharts #2786   38 frames · last 0.0 s ago
+done OBS recording stopped

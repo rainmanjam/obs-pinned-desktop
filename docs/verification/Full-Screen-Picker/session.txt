@@ -1,0 +1,8 @@
+OtherDesktop Center display, id 1, bounds {{0, 0}, {2560, 1440}}
+CenterClock Center display, id 1, bounds {{0, 0}, {2560, 1440}}
+CenterClock Activating OtherDesktop, request sent 1
+OtherDesktop Activation requested, active Space 0, display 1
+CenterClock Clock Space inactive, regular desktop active. Requesting off-screen pin for #2849
+OtherDesktop Activating CenterClock, request sent 1
+CenterClock Returned to clock Space
+CenterClock Finished

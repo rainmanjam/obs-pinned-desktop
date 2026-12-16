@@ -1,0 +1,11 @@
+starting 33.0.3
+ready No windows pinned. Choose a display and start the countdown.
+browsing 2849
+pinning 2849
+armed 1 of 1 windows have an image.
+CenterClock #2849   1 frames · last 0.0 s ago
+recording 1 of 1 windows have an image.
+CenterClock #2849   6 frames · last 0.0 s ago
+stopping 1 of 1 windows have an image.
+CenterClock #2849   37 frames · last 0.0 s ago
+done OBS recording stopped

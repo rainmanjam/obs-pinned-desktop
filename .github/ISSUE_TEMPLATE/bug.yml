@@ -1,0 +1,50 @@
+name: Capture or installation problem
+description: Report a reproducible problem with a window, workspace switch or download.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For an unexpected disclosure of private content, please [report privately](https://github.com/rainmanjam/obs-pinned-desktop/security/advisories/new).
+        Use a test clock or blank document. Remove names, window titles, paths, tokens and private footage before attaching anything.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - macOS native source
+        - Windows script
+        - Linux X11 script
+        - Linux Wayland script
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Plugin or script version, OBS version, OS version and CPU architecture
+    validations:
+      required: true
+  - type: input
+    id: displays
+    attributes:
+      label: Display setup, scaling, desktop environment and capture method
+      placeholder: e.g. two displays at 150% and 100%, KDE Plasma, PipeWire
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include how you pinned the window, whether you switched workspaces and which app was drawing.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual result
+      description: Include whether preview and the recorded file differ. For the Mac source, note the frame counters before and after the switch.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant redacted OBS or Script Log lines
+      render: text

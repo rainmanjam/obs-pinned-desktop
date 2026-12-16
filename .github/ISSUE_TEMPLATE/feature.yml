@@ -1,0 +1,15 @@
+name: Feature request
+description: Describe a new workflow or platform improvement.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What should the audience keep seeing?
+      description: Include the OS, display setup and app types involved.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: What have you tried, and what must stay out of the recording?
