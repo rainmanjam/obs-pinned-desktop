@@ -15,12 +15,12 @@ Three windows pinned on Desktop 3 while Desktop 5 was active. In this 1080p reco
 
 | Environment | Download | What works today |
 | --- | --- | --- |
-| macOS 15+ on Apple Silicon | `macos-arm64.zip` | Native OBS video source. Tested with OBS Studio 33.0.3 on macOS 27.4. |
-| Windows | `windows-linux-prototype.zip` | Experimental Python script to position existing Windows Graphics Capture sources. |
+| macOS 15+ on Apple Silicon | [Mac ZIP · v0.2.0](https://github.com/rainmanjam/obs-pinned-desktop/releases/download/v0.2.0/obs-pinned-desktop-0.2.0-macos-arm64.zip) | Native OBS video source. Tested with OBS Studio 33.0.3 on macOS 27.4. |
+| Windows | [Prototype ZIP · v0.2.0](https://github.com/rainmanjam/obs-pinned-desktop/releases/download/v0.2.0/obs-pinned-desktop-0.2.0-windows-linux-prototype.zip) | Experimental Python script to position existing Windows Graphics Capture sources. |
 | Linux on X11 | Same prototype | Reads XComposite window positions and stacking order for a scene. |
 | Linux on Wayland | Same prototype | Tiles existing PipeWire sources. Select individual windows in the portal. |
 
-The Mac build is ad hoc signed and **not notarized**. macOS may block it. [Build locally](docs/INSTALL.md#build-from-source) if needed. Windows and Linux still need end-to-end recording tests on real workspaces. [Platform details and test plan](docs/platforms.md).
+[Verify the downloads](https://github.com/rainmanjam/obs-pinned-desktop/releases/download/v0.2.0/SHA256SUMS.txt). The Mac build is ad hoc signed and **not notarized**. macOS may block it. [Build locally](docs/INSTALL.md#build-from-source) if needed. Windows and Linux still need end-to-end recording tests on real workspaces. [Platform details and test plan](docs/platforms.md).
 
 ## Try it in OBS on a Mac
 

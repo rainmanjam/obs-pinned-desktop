@@ -1,6 +1,6 @@
 # Contributing
 
-Use a short-lived branch and a pull request against `main`. Include the OBS version, OS, architecture and capture method. Use synthetic test windows. Follow the [security guide](SECURITY.md) for private reports. Contributions are accepted under GPL-2.0-or-later.
+Use a short-lived branch and a pull request against `main`. Include the OBS version, OS, architecture and capture method. Use synthetic test windows. Follow the [code of conduct](CODE_OF_CONDUCT.md) and use the [security guide](SECURITY.md) for private reports. Contributions are accepted under GPL-2.0-or-later.
 
 ## Build and test
 

@@ -65,7 +65,10 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends openbox x11-utils x11-xserver-utils xvfb xauth
-          xvfb-run -a sh -c 'openbox >/tmp/openbox.log 2>&1 & python3 Tests/native_geometry.py'
+          for attempt in 1 2 3; do
+            echo "Fresh X11 desktop $attempt"
+            xvfb-run -a sh -c 'openbox >/tmp/openbox.log 2>&1 & python3 Tests/native_geometry.py'
+          done
 
   verify:
     name: Verify recorded frames and scripts
